@@ -542,6 +542,20 @@ min-width: 280px;
 .footer ul li {
     display: inline-block;
 }
+.footer .contact-details{
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    margin: 0 0 20px;
+}
+.footer .contact-details a{
+    color: var(--main-color);
+    border-bottom: 2px solid transparent;
+    transition: 0.3s ease-in-out;
+}
+.footer .contact-details a:hover{
+    border-bottom: 2px solid var(--main-color);
+}
 .footer .copyright{
     text-align: center;
     color: white;
@@ -594,7 +608,7 @@ min-width: 280px;
     }
 }
 @media(max-width:895px){
-    menu-icon{
+    #menu-Icon{
         display: block;
     }
     .navbar{

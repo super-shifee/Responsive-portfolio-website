@@ -1,25 +1,22 @@
-let menuIcon=document.querySelector("#menu-icon");
+let menuIcon=document.querySelector("#menu-Icon");
 let navbar = document.querySelector('.navbar');
-let sections = document.querySelectorAll('section');
-let navlinks = document.querySelectorAll('header navlinks');
+let sections = document.querySelectorAll('section[id]');
+let navlinks = document.querySelectorAll('header nav a');
 
 
-window.onscroll = () =>{
-    sections.forEach(sec =>{
-        let top = window.scrolly;
-        let offset = sec.offsetTop - 150;
-        let height = sec.offsetHeight;
-        let id = sec.getAttribute('id');
+window.onscroll = () => {
+    let scrollPosition = window.scrollY;
 
+    sections.forEach(sec => {
+        let start = sec.offsetTop - 150;
+        let end = start + sec.offsetHeight;
 
-        if(top >= offset && top > top + height){
-            navlinks.forEach(links => {
-                links.classList.remove('active');
-                document.querySelector('header nav a [href*=' + id +'  ]').classList.add('active')
-
-            })
+        if (scrollPosition >= start && scrollPosition < end) {
+            navlinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + sec.id);
+            });
         }
-    })
+    });
 }
 
 menuIcon.onclick = () =>{
