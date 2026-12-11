@@ -1,4 +1,4 @@
-let menuIcon=document.querySelector("#menu-icon");
+let menuIcon=document.querySelector("#menu-Icon");
 let navbar = document.querySelector('.navbar');
 let sections = document.querySelectorAll('section');
 let navlinks = document.querySelectorAll('header navlinks');

@@ -608,7 +608,7 @@ min-width: 280px;
     }
 }
 @media(max-width:895px){
-    menu-icon{
+    #menu-Icon{
         display: block;
     }
     .navbar{
